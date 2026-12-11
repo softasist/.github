@@ -1,0 +1,26 @@
+name: Task
+description: Ask for a new feature or a change
+title: "feat: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What should we do, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: How do we know it is done?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Trello card or file link
+  - type: input
+    id: due
+    attributes:
+      label: Due date
+      description: Only if it is known

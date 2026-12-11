@@ -1,0 +1,35 @@
+name: Bug
+description: Report something that does not work
+title: "fix: "
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what should have happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it?
+      placeholder: |
+        1. Open the page
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where?
+      description: Page address, device, browser
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      options:
+        - The live site is broken
+        - It blocks work
+        - Small problem
+    validations:
+      required: true

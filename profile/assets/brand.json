@@ -1,0 +1,31 @@
+{
+  "type": "org",
+  "line": "The software brand of Dijivo",
+  "icons": [
+    "code",
+    "branch",
+    "bolt"
+  ],
+  "badges": [
+    {
+      "text": "Web",
+      "icon": "browser"
+    },
+    {
+      "text": "E-commerce",
+      "icon": "cart"
+    },
+    {
+      "text": "Mobile",
+      "icon": "phone"
+    },
+    {
+      "text": "Automation",
+      "icon": "bot"
+    },
+    {
+      "text": "Infrastructure",
+      "icon": "server"
+    }
+  ]
+}
